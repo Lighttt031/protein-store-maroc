@@ -44,7 +44,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-xs">
       {/* Top Announcement Bar */}
-      <div className="bg-[#0E3293] text-white text-[11px] sm:text-xs font-semibold tracking-wide py-2 px-4 text-center">
+      <div className="bg-[#060A13] text-white text-[11px] sm:text-xs font-semibold tracking-wide py-2 px-4 text-center border-b border-slate-800">
         <p className="max-w-7xl mx-auto truncate">{t.announcement}</p>
       </div>
 

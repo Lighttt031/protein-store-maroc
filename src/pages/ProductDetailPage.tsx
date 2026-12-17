@@ -5,15 +5,19 @@ import {
   Lock,
   MessageCircle,
   Minus,
+  Moon,
   Plus,
   Rocket,
+  ShieldCheck,
   ShoppingCart,
   Star,
+  Sun,
   Truck,
   Wallet,
 } from 'lucide-react';
 import { ProductCard } from '../components/ProductCard';
 import { SeoHead } from '../components/SeoHead';
+import { Tilt3DCard } from '../components/Tilt3DCard';
 import { assetUrl, buildWhatsAppUrl, SITE_CONFIG } from '../config/site';
 import { useCart } from '../context/CartContext';
 import { getProductBySlug, PRODUCTS } from '../data/products';
@@ -32,6 +36,7 @@ export function ProductDetailPage() {
   const [selectedVariantIdx, setSelectedVariantIdx] = useState(0);
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState<DetailTab>('description');
+  const [studioDark, setStudioDark] = useState(false);
 
   useEffect(() => {
     if (product) {
@@ -82,17 +87,71 @@ export function ProductDetailPage() {
 
           {/* Main 2-Column Product Layout */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            {/* Left Column: Image Gallery */}
-            <div className="lg:col-span-6 space-y-4">
-              <div className="aspect-square w-full rounded-2xl border border-slate-200 bg-white p-6 flex items-center justify-center overflow-hidden shadow-2xs">
-                <img
-                  src={assetUrl(product.gallery[selectedImgIdx] || product.image)}
-                  alt={`${product.shortName} - Vue ${selectedImgIdx + 1}`}
-                  width={600}
-                  height={600}
-                  className="w-full h-full object-contain"
-                />
-              </div>
+            {/* Left Column: Interactive 3D Studio Image Gallery */}
+            <div className="lg:col-span-6 space-y-4 perspective-1200">
+              <Tilt3DCard
+                maxTilt={9}
+                glareOpacity={studioDark ? 0.18 : 0.1}
+                scaleOnHover={1.015}
+                className="rounded-2xl"
+              >
+                <div
+                  className={`relative aspect-square w-full rounded-2xl border p-6 flex items-center justify-center overflow-hidden shadow-tactile transition-colors duration-300 ${
+                    studioDark
+                      ? 'obsidian-grid-bg border-slate-700'
+                      : 'bg-white border-slate-200'
+                  }`}
+                >
+                  {/* Top Bar: Studio Mode Toggle + Original Badge */}
+                  <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-20">
+                    <span
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-extrabold ${
+                        studioDark
+                          ? 'bg-amber-400/20 border border-amber-400/40 text-amber-300'
+                          : 'bg-emerald-50 border border-emerald-200 text-emerald-700'
+                      }`}
+                    >
+                      <ShieldCheck className="w-3.5 h-3.5" />
+                      100% Authentique
+                    </span>
+
+                    <button
+                      type="button"
+                      onClick={() => setStudioDark((prev) => !prev)}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-extrabold border transition-colors ${
+                        studioDark
+                          ? 'bg-white/10 border-white/20 text-white hover:bg-white/20'
+                          : 'bg-slate-900 border-slate-800 text-white hover:bg-slate-800'
+                      }`}
+                      aria-label="Basculer le mode d'éclairage du studio 3D"
+                    >
+                      {studioDark ? (
+                        <>
+                          <Sun className="w-3.5 h-3.5 text-amber-300" />
+                          <span>Studio Clair</span>
+                        </>
+                      ) : (
+                        <>
+                          <Moon className="w-3.5 h-3.5 text-blue-300" />
+                          <span>Studio Dark 3D</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  <img
+                    src={assetUrl(product.gallery[selectedImgIdx] || product.image)}
+                    alt={`${product.shortName} - Vue ${selectedImgIdx + 1}`}
+                    width={600}
+                    height={600}
+                    className={`tilt-3d-pop w-full h-full object-contain rounded-xl ${
+                      studioDark
+                        ? 'drop-shadow-[0_24px_30px_rgba(21,69,194,0.45)]'
+                        : 'drop-shadow-[0_18px_22px_rgba(15,23,42,0.14)]'
+                    }`}
+                  />
+                </div>
+              </Tilt3DCard>
 
               {product.gallery.length > 1 && (
                 <div className="flex items-center gap-3 overflow-x-auto pb-1">
