@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Mass Gainer 5.4kg Protein Store Maroc">
+  <defs>
+    <radialGradient id="shadowG" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pouchBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="22%" stop-color="#272e3b"/>
+      <stop offset="52%" stop-color="#191f2a"/>
+      <stop offset="85%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="blueStripe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0e3293"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <ellipse cx="300" cy="532" rx="165" ry="24" fill="url(#shadowG)"/>
+  <!-- Gusset pouch silhouette -->
+  <path d="M168 84 Q168 70 184 70 L416 70 Q432 70 432 84 L446 492 Q448 524 414 528 L186 528 Q152 524 154 492 Z" fill="url(#pouchBody)"/>
+  <!-- Top zip seal -->
+  <path d="M168 102 L432 102" stroke="#374151" stroke-width="3"/>
+  <path d="M168 110 L432 110" stroke="#0b0f19" stroke-width="2"/>
+  <rect x="167" y="70" width="266" height="32" rx="6" fill="#1f2937" opacity="0.55"/>
+  <!-- Brand label area -->
+  <path d="M162 154 L438 154 L442 465 L158 465 Z" fill="#141a24"/>
+  <path d="M162 154 L360 154 L270 250 L161 250 Z" fill="url(#blueStripe)"/>
+  <path d="M350 465 L442 365 L442 465 Z" fill="url(#blueStripe)"/>
+  <rect x="160" y="150" width="280" height="6" fill="url(#goldAccent)"/>
+  <rect x="158" y="462" width="284" height="6" fill="url(#blueStripe)"/>
+  <!-- Specular vertical highlight -->
+  <path d="M210 75 L238 75 L230 524 L196 524 Z" fill="#ffffff" opacity="0.06"/>
+  <!-- Typography -->
+  <text x="300" y="218" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#93c5fd" letter-spacing="3">PROTEIN STORE</text>
+  <text x="300" y="286" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="900" fill="#ffffff" letter-spacing="1">MASS</text>
+  <text x="300" y="340" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="1">GAINER</text>
+  <rect x="218" y="362" width="164" height="3" fill="#2563eb"/>
+  <text x="300" y="396" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#cbd5e1">50G PROTÉINES • 780 KCAL</text>
+  <text x="300" y="424" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#f59e0b">GLUCIDES COMPLEXES + CRÉATINE</text>
+  <text x="300" y="502" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#94a3b8" letter-spacing="2">NET WT. 5.4 KG (12 LBS)</text>
+</svg>

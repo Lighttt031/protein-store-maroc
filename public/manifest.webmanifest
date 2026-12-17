@@ -1,0 +1,17 @@
+{
+  "name": "Protein Store Maroc",
+  "short_name": "Protein Store",
+  "description": "Compléments alimentaires authentiques USA/UE au Maroc. Livraison express 24-48h depuis Marrakech et paiement à la livraison (COD).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123EA3",
+  "lang": "fr-MA",
+  "icons": [
+    {
+      "src": "/images/whey-isolate.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

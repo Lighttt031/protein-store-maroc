@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="L-Carnitine 3000mg Thermo Protein Store Maroc">
+  <defs>
+    <radialGradient id="shadowLC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bottleLC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c2d80"/>
+      <stop offset="28%" stop-color="#1d4ed8"/>
+      <stop offset="56%" stop-color="#123ea3"/>
+      <stop offset="88%" stop-color="#0c2d80"/>
+      <stop offset="100%" stop-color="#081e59"/>
+    </linearGradient>
+    <linearGradient id="capLC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="35%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <ellipse cx="300" cy="526" rx="115" ry="18" fill="url(#shadowLC)"/>
+  <!-- Cap -->
+  <rect x="242" y="72" width="116" height="44" rx="8" fill="url(#capLC)"/>
+  <rect x="234" y="114" width="132" height="16" rx="4" fill="#1e293b"/>
+  <!-- Bottle Shoulder & Body -->
+  <path d="M238 130 L362 130 L404 190 L404 494 Q404 514 382 514 L218 514 Q196 514 196 494 L196 190 Z" fill="url(#bottleLC)"/>
+  <!-- Label -->
+  <rect x="196" y="216" width="208" height="252" fill="#ffffff"/>
+  <rect x="196" y="216" width="208" height="48" fill="#0f172a"/>
+  <rect x="196" y="424" width="208" height="44" fill="#123ea3"/>
+  <!-- Specular gloss -->
+  <path d="M222 136 L246 136 L240 508 L216 508 Z" fill="#ffffff" opacity="0.16"/>
+  <!-- Label Text -->
+  <text x="300" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" letter-spacing="2">SÈCHE &amp; DÉFINITION</text>
+  <text x="300" y="302" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="900" fill="#0f172a">L-CARNITINE</text>
+  <text x="300" y="344" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="900" fill="#123ea3">3000 MG</text>
+  <text x="300" y="378" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">+ THÉ VERT &amp; VITAMINE B6</text>
+  <text x="300" y="402" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#16a34a">SANS STIMULANTS • 0% SUCRE</text>
+  <text x="300" y="452" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" letter-spacing="1.5">500 ML • 20 DOSES</text>
+</svg>
